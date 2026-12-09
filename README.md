@@ -347,6 +347,7 @@ Swift must be able to <em>compile</em> the <code>glassEffect</code> calls, even 
 Yes. Give a <code>TabItem</code> an <code>iconPng</code> — a PNG drawn at 3x — and the native bar uses it as a template image, so it's still tinted like a symbol (selected and unselected colors). It takes precedence over <code>sfSymbol</code>, and the Material fallback shows it too. To use any <code>IconData</code> (Material, Cupertino, an icon font), render it to a PNG once:
 
 ```dart
+import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 Future<Uint8List> iconToPng(IconData icon, {double size = 22}) async {
